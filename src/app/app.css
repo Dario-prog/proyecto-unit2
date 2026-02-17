@@ -1,0 +1,143 @@
+:host {
+  --naranja: #FF8A00;
+  --azul: #004A99;
+  --oscuro: #1e1e1e;
+}
+
+.contenedor-principal {
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  background-color: #f0f0f0;
+  min-height: 100vh;
+}
+
+.barra-info {
+  background: var(--oscuro);
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 8px;
+  border-left: 6px solid var(--naranja);
+  margin-bottom: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: var(--azul);
+  text-transform: uppercase;
+  text-shadow: 2px 2px #fff;
+}
+
+.seccion-busqueda {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+input {
+  padding: 10px;
+  border: 2px solid var(--azul);
+  border-radius: 5px;
+  width: 200px;
+}
+
+button {
+  padding: 10px 20px;
+  background: var(--naranja);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.tarjeta-resultado {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  background: #fff4e6;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px dashed var(--naranja);
+}
+
+.tarjeta-resultado img { height: 100px; margin-right: 20px; }
+
+table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th { background: var(--azul); color: white; padding: 15px; }
+td { padding: 12px; border-bottom: 1px solid #eee; text-align: center; }
+
+.img-tabla { height: 50px; }
+
+tr:hover { background: #f9f9f9; }
+
+/* Estilos del Menú */
+.menu-navegacion {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+  background: #222;
+  padding: 10px;
+  border-radius: 50px;
+}
+
+.menu-navegacion button {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.menu-navegacion button.activo {
+  background: #0b3d91; /* Azul NASA */
+  border-color: #0b3d91;
+}
+
+/* Estilos NASA */
+.contenedor-nasa {
+  color: #333;
+}
+
+.header-nasa {
+  text-align: center;
+  color: #0b3d91;
+}
+
+.card-apod {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card-apod img {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+}
+
+.info-apod {
+  padding: 20px;
+}
+
+.espacio-trabajo {
+  border: 2px dashed #ccc;
+  padding: 40px;
+  text-align: center;
+  background: #eee;
+  border-radius: 10px;
+}

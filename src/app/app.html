@@ -1,0 +1,37 @@
+<div class="menu-navegacion">
+  <button (click)="irA('dragonball')" [class.activo]="seccionActual === 'dragonball'">Mundo Dragon Ball</button>
+  <button (click)="irA('nasa')" [class.activo]="seccionActual === 'nasa'">Cosmos Explorer 🚀</button>
+</div>
+
+<div *ngIf="seccionActual === 'dragonball'">
+</div>
+
+<div *ngIf="seccionActual === 'nasa'" class="contenedor-nasa">
+  
+  <div class="header-nasa">
+    <h1>Cosmos Explorer</h1>
+    <p>Explorando el universo con la NASA</p>
+  </div>
+
+  <section class="seccion-apod" *ngIf="datosNasa">
+    <h2>Imagen Astronómica del Día</h2>
+    <div class="card-apod">
+      <img [src]="datosNasa.url" alt="nasa apod">
+      <div class="info-apod">
+        <h3>{{datosNasa.title}}</h3>
+        <p>{{datosNasa.explanation}}</p>
+        <button (click)="alert('¡Programar guardado a favoritos!')">Guardar en Favoritos</button>
+      </div>
+    </div>
+  </section>
+
+  <hr>
+
+  <section class="seccion-marte">
+    <h2>Galería de Marte (Rovers)</h2>
+    <div class="espacio-trabajo">
+       <p>⚠️ Tarea: Aquí deberás crear un buscador de fotos de Marte.</p>
+       <button (click)="alert('Aquí debes llamar a tu futura función de Marte')">Consultar Rover Curiosity</button>
+    </div>
+  </section>
+</div>
